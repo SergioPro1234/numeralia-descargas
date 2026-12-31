@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Numeralia, pinta por número en Android</title>
+<meta name="description" content="Pinta por número o colorea libre con lápices de madera y plumones. Mitos, animales, autos y relatos animados. Gratis, sin anuncios y sin internet.">
+<meta name="theme-color" content="#1f3fd6">
+<meta property="og:type" content="website"><meta property="og:title" content="Numeralia"><meta property="og:description" content="Pinta por número o colorea libre. Descárgala gratis para Android.">
+<meta property="og:image" content="https://sergiopro1234.github.io/numeralia-descargas/img/portada.jpg"><meta property="og:url" content="https://sergiopro1234.github.io/numeralia-descargas/"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icono.png">
+<style>
+@font-face{font-family:"DM Sans";src:url(img/dmsans.woff) format("woff");font-weight:400 800;font-display:swap}
+:root{--azul:#1f3fd6;--sol:#ffd21f;--tinta:#141a3c;--gris:#525a80;--madera:#e2b67c;--fondo:#6d4425}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--tinta);font:18px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.05;letter-spacing:-.025em;margin:0;font-weight:800;text-wrap:balance}p{margin:0;text-wrap:pretty}[hidden]{display:none!important}
+.w{width:min(1080px,100%);margin-inline:auto;padding-inline:22px}
+a:focus-visible,button:focus-visible{outline:4px solid var(--tinta);outline-offset:3px}
+.hero{background:var(--azul);color:#fff}.hero a:focus-visible,.hero button:focus-visible{outline-color:#fff}
+.hero .w{display:grid;gap:26px;padding-block:20px 0}
+.marca{display:flex;align-items:center;gap:11px;font-weight:800;font-size:21px;letter-spacing:-.02em}.marca img{width:42px;height:42px;border-radius:12px;background:#17329f}
+.dice{display:grid;gap:16px;justify-items:start}
+h1{font-size:clamp(42px,12.200vw,76px)}
+.dice p{font-size:19px;max-width:31em}
+.bajar{display:inline-flex;align-items:center;justify-content:center;min-height:62px;padding:8px 30px;border-radius:18px;background:var(--sol);color:var(--tinta);font:800 20px/1.2 "DM Sans",sans-serif;text-decoration:none;text-align:center}.bajar:active{transform:translateY(2px)}
+.dice .dato{font-size:16px;color:#dfe5ff}
+.ojo{background:#fff;color:var(--tinta);border-radius:16px;padding:14px 18px;font-size:16px;line-height:1.45}.ojo a{color:var(--azul);font-weight:700}
+.hoja{position:relative;justify-self:center;width:min(100%,400px);padding:0;border:0;background:none;cursor:pointer;display:block;margin-bottom:-34px;-webkit-tap-highlight-color:transparent}
+.hoja canvas{display:block;width:100%;aspect-ratio:3/3.7;border-radius:10px 10px 0 0;background:#fff;touch-action:pan-y}
+.caja{position:relative;background:var(--fondo);overflow:hidden}
+.caja svg{display:block;width:100%;height:104px}
+.tapa{height:34px;background:var(--madera) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='34' fill='none' stroke='%23c4935a' stroke-width='1.6'%3E%3Cpath d='M0 9c90-7 170 8 260 1s110-6 160-1M0 23c60 5 120-6 190-1s60 8 120 5 70-7 110-4'/%3E%3C/svg%3E")}
+section{padding-block:62px}h2{font-size:clamp(32px,8.400vw,50px)}
+.sub{color:var(--gris);max-width:36em;margin-top:12px}
+.tira{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;--l:max(22px,calc((100vw - 1036px)/2));scroll-padding-inline:var(--l);padding:26px var(--l) 10px;scrollbar-width:none}.tira::-webkit-scrollbar{display:none}
+.tira figure{margin:0;flex:0 0 min(62vw,236px);scroll-snap-align:start}.tira img{display:block;width:100%;height:auto;aspect-ratio:3/4;border-radius:10px;border:2px solid var(--tinta)}.tira figcaption{margin-top:10px;font-weight:700;line-height:1.25}
+.lapices{background:#dfe7fc}.lapices .w{display:grid;gap:28px;align-items:center}.lapices img{width:min(100%,430px);height:auto;border-radius:10px;border:2px solid var(--tinta);justify-self:center}
+ul.v{margin:20px 0 0;padding:0;list-style:none;display:grid;gap:12px}ul.v li{padding-left:34px;position:relative}ul.v li::before{content:"";position:absolute;left:0;top:7px;width:19px;height:12px;border-radius:6px;background:var(--c,#e23a2e);transform:rotate(-24deg)}
+ol{margin:28px 0 0;padding:0;list-style:none;display:grid;gap:22px;counter-reset:p}ol li{counter-increment:p;display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start}ol li::before{content:counter(p);width:52px;height:52px;border-radius:50%;border:2px solid var(--tinta);display:grid;place-items:center;font-weight:800;font-size:22px;background:var(--p)}
+ol b{display:block;font-size:20px;line-height:1.3}ol span{color:var(--gris)}
+.nota{margin-top:32px;border-left:6px solid var(--sol);padding:4px 0 4px 18px;max-width:38em}
+.fin{background:var(--azul);color:#fff}.fin .w{display:grid;gap:18px;justify-items:start}.fin p{max-width:34em}
+footer{background:var(--tinta);color:#c9cff0;font-size:15px;padding-block:26px}
+@media(min-width:860px){.hero .w{grid-template-columns:1.15fr 1fr;column-gap:56px}.marca{grid-column:1/-1}.dice{align-content:center;padding-bottom:70px}.hoja{align-self:end}.lapices .w{grid-template-columns:1fr 1fr;column-gap:60px}ol{grid-template-columns:repeat(3,1fr);gap:34px}ol li{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.bajar:active{transform:none}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="w">
+  <div class="marca"><img src="img/icono.png" alt="" width="42" height="42">Numeralia</div>
+  <div class="dice">
+    <h1>Toca un número y el dibujo toma color</h1>
+    <p>Pinta por número o colorea a tu manera con lápices de madera y plumones. Gratis, sin anuncios, sin cuenta y sin internet.</p>
+    <p class="ojo" id="ojo" hidden></p>
+    <a class="bajar" id="bajar" href="apk/numeralia-0.14.0.apk" download>Descargar para Android</a>
+    <p class="dato">Versión 0.14.0, 14,3 MB. Android 10 o superior.</p>
+  </div>
+  <button class="hoja" id="hoja" aria-label="Pintar el zorro de muestra"><canvas id="zorro" width="900" height="1110"></canvas></button>
+</div></header>
+<div class="caja" aria-hidden="true"><svg id="lap" preserveAspectRatio="xMidYMin slice"></svg><div class="tapa"></div></div>
+
+<main>
+<section><div class="w"><h2>Casi quinientos dibujos</h2><p class="sub">De la Pincoya a Pegaso. Algunos cuentan su historia en movimiento cuando terminas de pintarlos.</p></div>
+<div class="tira" tabindex="0" role="region" aria-label="Dibujos de muestra">
+<figure><img src="img/cl-pincoya.webp" width="450" height="600" loading="lazy" alt="La Pincoya baila en la playa de noche"><figcaption>Mitos de Chile</figcaption></figure>
+<figure><img src="img/gr-pegaso.webp" width="450" height="600" loading="lazy" alt="Un joven monta a Pegaso sobre la Quimera"><figcaption>Mitología griega y nórdica</figcaption></figure>
+<figure><img src="img/guacamayo.webp" width="450" height="600" loading="lazy" alt="Guacamayo rojo en una rama"><figcaption>Animales</figcaption></figure>
+<figure><img src="img/jesus-nacimiento.webp" width="450" height="600" loading="lazy" alt="El nacimiento de Jesús en el pesebre"><figcaption>La historia de Jesús</figcaption></figure>
+<figure><img src="img/quijote-molinos.webp" width="450" height="600" loading="lazy" alt="Don Quijote frente a los molinos"><figcaption>Libros y leyendas</figcaption></figure>
+<figure><img src="img/mandala-sol.webp" width="450" height="600" loading="lazy" alt="Mandala en tonos rojos y amarillos"><figcaption>Mandalas</figcaption></figure>
+<figure><img src="img/hot-rod.webp" width="450" height="600" loading="lazy" alt="Auto clásico con llamas en el desierto"><figcaption>Autos de lujo</figcaption></figure>
+<figure><img src="img/faro.webp" width="450" height="600" loading="lazy" alt="Faro al atardecer sobre las rocas"><figcaption>Paisajes</figcaption></figure>
+</div></section>
+
+<section class="lapices"><div class="w"><div><h2>Lápices que raspan el papel</h2><p class="sub">En Colorear libre no hay números: eliges el dibujo, el lápiz y el color.</p>
+<ul class="v"><li style="--c:#e23a2e">24 lápices de madera que se mezclan al pintar uno sobre otro.</li><li style="--c:#23a7a5">16 plumones que se oscurecen donde se cruzan.</li><li style="--c:#fdc62b">Cada uno suena distinto según la velocidad de tu mano.</li><li style="--c:#6f3fa0">También puedes convertir una foto tuya en lámina numerada, sin que salga de tu teléfono.</li></ul></div>
+<img src="img/gato.webp" width="720" height="960" loading="lazy" alt="Gato en una ventana, coloreado con lápices"></div></section>
+
+<section id="instalar"><div class="w"><h2>Cómo instalarla</h2>
+<ol><li style="--p:#ffd21f"><div><b>Descarga el archivo</b><span>Toca Descargar para Android y espera a que termine.</span></div></li><li style="--p:#8fd4b4"><div><b>Ábrelo y da permiso</b><span>La primera vez, Android pide autorizar a tu navegador para instalar apps. Actívalo y vuelve atrás.</span></div></li><li style="--p:#f58fb0"><div><b>Toca Instalar</b><span>Listo. Las próximas versiones te las avisa la misma app.</span></div></li></ol>
+<p class="nota">Es posible que Android avise que no reconoce la app. Pasa con las que todavía no están en Google Play. Descárgala solo desde esta página.</p></div></section>
+
+<section class="fin"><div class="w"><h2>¿Quieres ayudar a probarla?</h2><p>Numeralia está en etapa de prueba. Úsala unos días y cuéntame qué se trabó, qué dibujo te gustó y cuál falta. Escríbeme por donde encontraste este link.</p><a class="bajar" href="apk/numeralia-0.14.0.apk" download>Descargar para Android</a></div></section>
+</main>
+<footer><div class="w">© 2026 Numeralia. Todos los derechos reservados. No se permite copiar, modificar ni redistribuir la app o sus dibujos.</div></footer>
+
+<script>
+const $=i=>document.getElementById(i),ua=navigator.userAgent,quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// Dentro de Instagram, TikTok o Facebook las descargas suelen fallar: se ofrece abrir la página en Chrome
+{const o=$('ojo'),and=/Android/i.test(ua),ios=/iPhone|iPad|iPod/i.test(ua);
+if(and&&/Instagram|FBAN|FBAV|FB_IAB|musical_ly|TikTok|BytedanceWebview|Line\/|Snapchat|Twitter/i.test(ua)){const a=document.createElement('a');a.href='intent://'+location.host+location.pathname+'#Intent;scheme=https;action=android.intent.action.VIEW;end';a.textContent='Abrir en el navegador';o.append('Estás dentro de otra app y aquí la descarga puede fallar. ',a);o.hidden=false}
+else if(ios||!and){o.textContent=ios?'Por ahora Numeralia solo está para Android.':'Abre esta página en tu teléfono Android para instalarla.';o.hidden=false}}
+// Lápices del estuche
+{const C=['#fdc62b','#f58a1f','#e23a2e','#d93a86','#b48ad8','#6f3fa0','#2f6fce','#6fbdec','#23a7a5','#2f9a4d','#97c93d','#b3733f'],h=[10,26,4,18,30,8,22,2,16,28,12,24],m=(c,t)=>'rgb('+[1,3,5].map(i=>{const v=parseInt(c.slice(i,i+2),16);return Math.round(t<0?v*(1+t):v+(255-v)*t)})+')',s=$('lap'),pon=()=>{const n=Math.max(8,Math.ceil(innerWidth/46));s.setAttribute('viewBox',`0 0 ${n*46} 104`);s.innerHTML=Array.from({length:n},(_,i)=>{const c=C[i%12];return `<g transform="translate(${i*46+5} ${h[i%12]+4})"><path d="M4 48L15 14h6l11 34v104H4z" fill="#ecc68f"/><path d="M4 48L15 14h3v38z" fill="#d9aa6c"/><path d="M14.200 16.500L18 3l3.800 13.500q-3.800 2.600-7.600 0z" fill="${c}"/><path d="M4 48q4.600-7 9 0V152H4z" fill="${m(c,-.24)}"/><path d="M13 48q5-8 10 0V152H13z" fill="${c}"/><path d="M23 48q4.500-7 9 0V152H23z" fill="${m(c,.24)}"/></g>`}).join('')};pon();addEventListener('resize',pon)}
+// El zorro se pinta con el dedo; un toque lo pinta entero
+{const c=$('zorro'),g=c.getContext('2d'),A=new Image(),B=new Image(),M=document.createElement('canvas'),q=M.getContext('2d');M.width=900;M.height=1110;let lleno=false,ult=null,anim=0;
+const dib=()=>{g.globalCompositeOperation='source-over';g.drawImage(A,0,20,900,1110,0,0,900,1110);const t=document.createElement('canvas');t.width=900;t.height=1110;const k=t.getContext('2d');k.drawImage(M,0,0);k.globalCompositeOperation='source-in';k.drawImage(B,0,20,900,1110,0,0,900,1110);g.drawImage(t,0,0)};
+const raya=(a,b)=>{q.lineCap='round';q.lineWidth=130;q.beginPath();q.moveTo(...a);q.lineTo(b[0]+.1,b[1]);q.stroke();dib()},P=e=>{const r=c.getBoundingClientRect();return[(e.clientX-r.left)/r.width*900,(e.clientY-r.top)/r.height*1110]};
+const abre=(x,y)=>{cancelAnimationFrame(anim);if(lleno){q.clearRect(0,0,900,1110);lleno=false;return dib()}lleno=true;const t0=performance.now(),f=t=>{const u=quieto?1:Math.min(1,(t-t0)/650);q.beginPath();q.arc(x,y,1450*u*u+20,0,7);q.fill();dib();if(u<1)anim=requestAnimationFrame(f)};anim=requestAnimationFrame(f)};
+Promise.all([[A,'img/zorro-numeros.webp'],[B,'img/zorro.webp']].map(([i,s])=>{i.src=s;return i.decode()})).then(()=>{q.beginPath();q.moveTo(470,0);q.lineTo(900,0);q.lineTo(900,1110);q.lineTo(400,1110);q.fill();dib();
+let ini=null;c.addEventListener('pointerdown',e=>{ini=ult=P(e)});c.addEventListener('pointermove',e=>{if(!ult||!(e.buttons||e.pointerType==='touch'))return;const n=P(e);if(ini&&Math.hypot(n[0]-ini[0],n[1]-ini[1])>24)ini=null;if(!ini){if(lleno){q.clearRect(0,0,900,1110);lleno=false}raya(ult,n)}ult=n});
+addEventListener('pointerup',()=>{ult=null});c.addEventListener('pointercancel',()=>{ult=ini=null});$('hoja').addEventListener('click',e=>{if(e.detail===0)return abre(450,600);if(ini)abre(...ini);ini=null})}).catch(()=>{})}
+</script>
+</body>
+</html>

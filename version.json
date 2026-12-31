@@ -1,0 +1,13 @@
+{
+  "version_code": 17,
+  "version": "0.14.0",
+  "obligatoria": false,
+  "novedades": [
+    "Pantalla más limpia: ya no aparece un mensaje al tocar otro color o al completar uno.",
+    "Si te gustaban, actívalos en Ajustes, en Mensajes al pintar.",
+    "La app y sus dibujos ahora van protegidos."
+  ],
+  "link": "https://github.com/SergioPro1234/numeralia-descargas/raw/main/apk/numeralia-0.14.0.apk",
+  "tamano": 14958638,
+  "sha256": "d16f2fff2e8df585260a13bc971e96c50c679146eb5cedd2ad298d6c28a022a9"
+}
