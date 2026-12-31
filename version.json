@@ -1,13 +1,13 @@
 {
-  "version_code": 17,
-  "version": "0.14.0",
+  "version_code": 18,
+  "version": "0.15.0",
   "obligatoria": false,
   "novedades": [
-    "Pantalla más limpia: ya no aparece un mensaje al tocar otro color o al completar uno.",
-    "Si te gustaban, actívalos en Ajustes, en Mensajes al pintar.",
-    "La app y sus dibujos ahora van protegidos."
+    "Numeralia ahora se llama Pincat. Es la misma app, con todos tus dibujos.",
+    "Conoce a Pincat, la gata pintora: está en Animales, lista para pintar.",
+    "Ícono nuevo: búscala como Pincat en tu teléfono."
   ],
-  "link": "https://github.com/SergioPro1234/numeralia-descargas/raw/main/apk/numeralia-0.14.0.apk",
-  "tamano": 14958638,
-  "sha256": "d16f2fff2e8df585260a13bc971e96c50c679146eb5cedd2ad298d6c28a022a9"
+  "link": "https://github.com/SergioPro1234/numeralia-descargas/raw/main/apk/pincat-0.15.0.apk",
+  "tamano": 14985661,
+  "sha256": "d63650f4b3be3ef88e235168d02637151642d2fdad98b296b8ed7fd88c4033e2"
 }
