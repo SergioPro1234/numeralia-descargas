@@ -1,13 +1,14 @@
 {
-  "version_code": 18,
-  "version": "0.15.0",
+  "version_code": 20,
+  "version": "0.17.0",
   "obligatoria": false,
   "novedades": [
-    "Numeralia ahora se llama Pincat. Es la misma app, con todos tus dibujos.",
-    "Conoce a Pincat, la gata pintora: está en Animales, lista para pintar.",
-    "Ícono nuevo: búscala como Pincat en tu teléfono."
+    "Tus fotos salen mucho más parecidas y con líneas limpias, sobre todo los rostros.",
+    "Elige si quieres pintarla con números o colorearla con lápiz libre.",
+    "Nuevo pincel, grosor a tu medida y un selector para crear tus propios colores.",
+    "Ahora puedes deshacer y rehacer, y tus láminas anteriores siguen igual."
   ],
-  "link": "https://github.com/SergioPro1234/numeralia-descargas/raw/main/apk/pincat-0.15.0.apk",
-  "tamano": 14985661,
-  "sha256": "d63650f4b3be3ef88e235168d02637151642d2fdad98b296b8ed7fd88c4033e2"
+  "link": "https://github.com/SergioPro1234/numeralia-descargas/raw/main/apk/pincat-0.17.0.apk",
+  "tamano": 15022210,
+  "sha256": "2f3c85a22df6928d3da14f956b5cf84929ab7bec9a9356a91c0b52375af2eeab"
 }
