@@ -2,7 +2,7 @@
 
 App para pintar por número en Android. Láminas originales, relatos animados y tus propias fotos convertidas en láminas. Funciona sin internet.
 
-**[Abrir la página de descarga](https://sergiopro1234.github.io/numeralia-descargas/)**
+**[Abrir la página de descarga](https://creacionessyc.pages.dev/)**
 
 **[Descargar Numeralia 0.14.0](https://github.com/SergioPro1234/numeralia-descargas/raw/main/apk/numeralia-0.14.0.apk)**
 
