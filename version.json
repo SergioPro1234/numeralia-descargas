@@ -1,14 +1,15 @@
 {
-  "version_code": 20,
-  "version": "0.17.0",
+  "version_code": 21,
+  "version": "0.18.0",
   "obligatoria": false,
   "novedades": [
-    "Tus fotos salen mucho más parecidas y con líneas limpias, sobre todo los rostros.",
-    "Elige si quieres pintarla con números o colorearla con lápiz libre.",
-    "Nuevo pincel, grosor a tu medida y un selector para crear tus propios colores.",
-    "Ahora puedes deshacer y rehacer, y tus láminas anteriores siguen igual."
+    "Tus fotos pintadas ahora se ven casi como la foto: pelo, piel, telas y reflejos.",
+    "Recupera los detalles de las sombras sin aclarar los negros.",
+    "La paleta crece según la foto, con todos los tonos que necesita.",
+    "Elige la calidad: Estándar, Alta o Máxima.",
+    "Tus láminas anteriores siguen igual."
   ],
-  "link": "https://github.com/SergioPro1234/numeralia-descargas/raw/main/apk/pincat-0.17.0.apk",
-  "tamano": 15022210,
-  "sha256": "2f3c85a22df6928d3da14f956b5cf84929ab7bec9a9356a91c0b52375af2eeab"
+  "link": "https://github.com/SergioPro1234/numeralia-descargas/raw/main/apk/pincat-0.18.0.apk",
+  "tamano": 15027298,
+  "sha256": "202f73d6b6c0eae5aea193d9965ad975d3e11466f21b9dce875f97f3d5678a92"
 }
