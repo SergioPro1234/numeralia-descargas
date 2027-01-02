@@ -6,7 +6,7 @@ App para pintar por número en Android. Láminas originales, relatos animados y 
 
 **[Abrir la página de descarga](https://creacionessyc.pages.dev/)**
 
-**[Descargar Pincat 0.18.0](https://github.com/SergioPro1234/numeralia-descargas/raw/main/apk/pincat-0.18.0.apk)**
+**[Descargar Pincat 0.18.1](https://github.com/SergioPro1234/numeralia-descargas/raw/main/apk/pincat-0.18.1.apk)**
 
 Necesita Android 10 o superior. Al instalar, Android puede pedirte permiso para instalar apps desde tu navegador. Instala cada versión encima de la anterior, sin desinstalar, para conservar lo pintado.
 
