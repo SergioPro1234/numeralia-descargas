@@ -1,14 +1,14 @@
 {
-  "version_code": 22,
-  "version": "0.18.1",
+  "version_code": 23,
+  "version": "0.18.2",
   "obligatoria": false,
   "novedades": [
-    "Mucho más liviana: convierte tus fotos en calidad Máxima con una cuarta parte de la memoria.",
-    "Las fotos se convierten más rápido, con la misma calidad.",
-    "Acercar y mover láminas de fotos ahora es fluido.",
-    "Recorrer las categorías ya no pone lento el teléfono."
+    "Mucho más liviana y fluida, también en teléfonos modestos.",
+    "Pintar fotos ya no se pega al completar un color.",
+    "Tus fotos se convierten más rápido y con la misma calidad.",
+    "El taller de lápices usa menos memoria y los relatos se mueven más suaves."
   ],
-  "link": "https://github.com/SergioPro1234/numeralia-descargas/raw/main/apk/pincat-0.18.1.apk",
-  "tamano": 15031186,
-  "sha256": "dfcbbd4491c75d7378907a1edcdb67086088ebb919a5fc33de21e8f99ec9fb94"
+  "link": "https://github.com/SergioPro1234/numeralia-descargas/raw/main/apk/pincat-0.18.2.apk",
+  "tamano": 15032082,
+  "sha256": "b023a0702409025501bbc099eb564c51348828395efe4c86b5950cbea1b4fa01"
 }
